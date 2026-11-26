@@ -1,0 +1,190 @@
+{
+ "title": "Ultraviolet obstructions to gravitational clocks in null-cone quantum gravity",
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "description": "<p><strong>Unrefereed research candidate.</strong> A November 2026 proposal by Chandrasekaran (arXiv:2611.34924v1, posted 25 November 2026) quantises vacuum gravity on intersecting null cones. It uses a gravitational clock, the affine time light needs to reach a prescribed corner area, to select a finite-dimensional Hilbert space for a causal diamond, and bounds that space by counting quanta of a quadratic cost of radiation in the cap. Both steps are spectral, so the clock and the cost must be self-adjoint operators. The clock is the exponential of a squared quantum field integrated over an interval with sharp ends.</p><p><strong>Results.</strong> The paper works in the linearised radiative sector about a round cone, quantised in a stated natural linearised Fock realisation compatible with the source's local ultraviolet behaviour; the source does not fix this realisation. For every Gaussian state the focusing integral is infinite on every subinterval almost surely, and without a regulator the Weyl-ordered focusing form is infinite on every state with second moments. In the Fock realisation the Weyl-ordered ground value grows like K<sup>2</sup> in the number K of radial modes; the normal-ordered ground value is of order &minus;K; and the Wick-ordered clock, positive and with the classical vacuum reading, is a quadratic form that is not closable, every closable form below it being zero. So the three natural prescriptions (Weyl, normal and Wick ordering) fail to provide the required clock with the specified domain and properties. This is not a claim that no clock can exist. For the cap cost the paper gives an exact Weyl law, N(E) = (1&minus;&epsilon;<sup>3</sup>)E<sup>3</sup>/(1152&pi;<sup>7</sup>), and the exact configuration-count constant; summed over tensor harmonics the normal-ordered cost is unbounded below, and at every sufficiently large fixed radial cutoff the diagonalising Bogoliubov transformation is not unitarily implementable (Theorem G); the continuum case is open. Four mechanisms are separated: local roughness, sharp window ends, the pinned cap amplitude and angular proliferation.</p><p><strong>Limits.</strong> Linearised sector only, in one natural choice of realisation that the source does not force. The results do not show that the full non-linear construction fails. Mechanisms build on Helfer (1996, 1999) on quadratic Hamiltonians of linear fields, and the paper relates to Freidel and Kirklin (2026) on the dressing time.</p><p><strong>Contents.</strong> The paper (LaTeX source, PDF, Markdown and Figure 2), Python scripts (mode functions, cap cost, truncated Fock space and one check script per group of results) with their logs, automated tests, the bibliography, a machine-readable index, a research-gate record, a review summary, a replay receipt and SHA-256 sums.</p><p><strong>Assurance.</strong> Written proofs with computational checks. Internal AI-assisted checking: a Claude review panel and proof audit, one revision round, a re-review, a clean replay, and one AI-assisted cross-model review with Astra (gpt-6.2-astra). This is not peer review, independent reproduction or formal verification. Creator: Anonymous. Text CC0-1.0; code MIT.</p>",
+ "creators": [
+  {
+   "name": "Anonymous"
+  }
+ ],
+ "access_right": "open",
+ "license": "cc-zero",
+ "version": "0.1.0-candidate",
+ "publication_date": "2026-11-26",
+ "keywords": [
+  "quantum gravity",
+  "null cones",
+  "gravitational clock",
+  "Raychaudhuri equation",
+  "quadratic forms",
+  "Bogoliubov transformations",
+  "unitary implementability",
+  "Wick ordering",
+  "ultraviolet divergences",
+  "Fock space"
+ ],
+ "notes": "Code (*.py, run_all.sh, tools and the CI workflow) is MIT; prose, manuscript, figures, logs and records are CC0-1.0.",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/ipitchford/null-cone-clock-uv-obstructions/tree/v0.1.0-candidate",
+   "relation": "isSupplementTo",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://evidencepress.org/releases/null-cone-clock-uv-obstructions/",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.1007/978-1-4612-1372-7_8",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/978-3-319-21353-8_5",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/978-3-642-66282-9",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/bf01645492",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/jhep04(2013)156",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/jhep07(2024)214",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/jhep08(2026)130",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/jhep12(2024)028",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/s00220-002-0719-y",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/s002200100540",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/s10955-025-03415-y",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1016/0003-4916(78)90006-4",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1016/0022-1236(78)90094-0",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1016/0370-1573(91)90015-e",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1016/j.jfa.2015.12.007",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1063/1.2435597",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1063/1.5017931",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1088/0264-9381/13/11/002",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1088/0264-9381/16/8/306",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1088/1361-6382/ae0235",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1090/s0002-9947-1962-0137504-6",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1090/surv/062",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1103/physrev.34.163",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1103/physrevd.67.044003",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1142/s0129055x05002406",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1515/9781400882427",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.2307/2371062",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "arXiv:2611.34924",
+   "relation": "references",
+   "scheme": "arxiv"
+  },
+  {
+   "identifier": "arXiv:2607.07785",
+   "relation": "references",
+   "scheme": "arxiv"
+  },
+  {
+   "identifier": "arXiv:hep-th/9908012",
+   "relation": "references",
+   "scheme": "arxiv"
+  }
+ ]
+}

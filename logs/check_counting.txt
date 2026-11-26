@@ -1,0 +1,20 @@
+(a) lowest s*nu: {2: [348.52, 621.74, 888.87], 5: [607.9, 904.3, 1174.93], 20: [1932.55, 2297.61, 2618.6]}  diagnostics: {'min_eig_M': 325.3650068596173, 'pairing_defect': 2.7939677238464355e-09}
+(b) E=6000 j=  2: count= 21  WKB= 21.69
+(b) E=6000 j= 10: count= 19  WKB= 19.22
+(b) E=6000 j= 30: count= 11  WKB= 10.93
+(b) E=6000 j= 60: count=  2  WKB=  2.12
+(b) E=12000 j=  2: count= 43  WKB= 43.50
+(b) E=12000 j= 10: count= 42  WKB= 42.47
+(b) E=12000 j= 30: count= 34  WKB= 34.12
+(b) E=12000 j= 60: count= 22  WKB= 22.02
+(c) valid range s*nu <= 11869;  N/E^3 at ends: 2.800e-07, 2.837e-07;  fitted C = 2.8468e-07;  analytic C = 2.8712e-07
+    coefficient of (s Q*)^(3/4): fitted 0.06470, analytic 0.06484
+(d) s*Q*=4e+03: canonical upper bound from the spectrum =   30.05;  asymptotic =   32.61
+(d) s*Q*=1e+04: canonical upper bound from the spectrum =   61.48;  asymptotic =   64.84
+(d) s*Q*=2e+04: canonical upper bound from the spectrum =  105.06;  asymptotic =  109.05
+(d) s*Q*=4e+04: canonical upper bound from the spectrum =  178.79;  asymptotic =  183.40
+(e) j=2, K=  16: normal-ordered ground value of Q = -3.2740 (units 1/s);  lowest frequency 348.678
+(e) j=2, K=  32: normal-ordered ground value of Q = -3.8748 (units 1/s);  lowest frequency 348.572
+(e) j=2, K=  64: normal-ordered ground value of Q = -4.3077 (units 1/s);  lowest frequency 348.521
+(e) j=2, K= 128: normal-ordered ground value of Q = -4.5961 (units 1/s);  lowest frequency 348.495
+(e) j=2, K= 256: normal-ordered ground value of Q = -4.7780 (units 1/s);  lowest frequency 348.483

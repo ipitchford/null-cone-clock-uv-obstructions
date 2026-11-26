@@ -1,0 +1,10 @@
+# Interpreter and packages used for every log in this bundle.
+# Create with:  conda env create -f environment.yml
+name: null-cone-clock
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.5
+  - pip
+  - pip:
+      - -r requirements.txt

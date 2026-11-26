@@ -1,0 +1,17 @@
+Release replay environment (26 November 2026, macOS arm64 host)
+Interpreter (printed inside the run, not assumed): `uv run --python 3.13 --with numpy==2.5.3 --with scipy==1.18.1
+--with matplotlib==3.11.2` resolved to CPython 3.13.5 with numpy 2.5.3, scipy 1.18.1 and matplotlib 3.11.2.
+Packages: requirements.txt (environment.yml for conda). No compiler. Working directory: the package root.
+Flags: PYTHONOPTIMIZE=1 for `run_all.sh --full` (every script ran optimised), then `python3 -O test_all.py` and
+`python3 -O check_revision.py`. OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1, MPLBACKEND=Agg. Run time about
+9.5 minutes on two CPUs. No random numbers.
+GitHub CI: ubuntu-latest, actions/setup-python 3.13, packages from requirements.txt. One job: manifest; in a fresh copy,
+test_all.py and check_revision.py under -O (exit 0, same number of PASS lines as the shipped logs, no FAIL);
+logs/revision.json compared by tools/compare_json.py; a negative control (the Wick vacuum reading expected in
+test 9 shifted by 1e-3 must fail under -O with "FAIL 9"); working tree unchanged. The full run_all.sh --full replay
+is kept off CI (slow) and recorded in REPLAY_RECEIPT.md.
+Comparison policy: same JSON structure and keys; strings, booleans and integers equal; floats within relative 1e-6,
+or absolute 1e-9 when both are below 1e-6 in magnitude; NaN matches NaN. Declared key alias: the shipped
+logs/revision.json predates a rename in check_revision.py of the joint-limit key u_vacuum_mean to u_exp_meanZ (same
+quantity and values; logs/check_revision.txt is byte-identical on replay). Interpreter versions are not part of any
+output. figure.pdf embeds a creation date and is not compared byte for byte.

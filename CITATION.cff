@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using these metadata."
+type: software
+title: "Ultraviolet obstructions to gravitational clocks in null-cone quantum gravity"
+abstract: "Unrefereed research candidate. In the linearised radiative sector of Chandrasekaran's null-cone quantisation of gravity, quantised in a stated natural Fock realisation, Weyl, normal and Wick ordering each fail to give the gravitational clock the construction needs; the Wick-ordered clock form is not closable. Exact Weyl-law and counting constants for the cap cost; the normal-ordered cap cost is unbounded below and, at every sufficiently large fixed radial cutoff, not diagonalisable by an implementable Bogoliubov transformation."
+authors:
+  - name: "Anonymous"
+version: "0.1.0-candidate"
+date-released: "2026-11-26"
+doi: "10.5281/zenodo.24563185"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24563185"
+    description: "This version"
+  - type: doi
+    value: "10.5281/zenodo.24563184"
+    description: "All versions (concept DOI)"
+repository-code: "https://github.com/ipitchford/null-cone-clock-uv-obstructions"
+url: "https://evidencepress.org/releases/null-cone-clock-uv-obstructions/"
+license: CC0-1.0
+keywords:
+  - quantum gravity
+  - null cones
+  - gravitational clock
+  - quadratic forms
+  - Bogoliubov transformations
+  - Wick ordering
+preferred-citation:
+  type: article
+  title: "Ultraviolet obstructions to gravitational clocks in null-cone quantum gravity"
+  authors:
+    - name: "Anonymous"
+  year: 2026
+  doi: "10.5281/zenodo.24563185"
+  publisher:
+    name: "Zenodo"
+  notes: "Version 0.1.0-candidate; unrefereed"

@@ -1,0 +1,24 @@
+[0.1,1.0] K=   8  E0W=      970.060  Z=      976.812  Z-E0W=    6.752 <=     4508.9  E0W/(cK^2)=1.0805  | E0=   -6.752  lower bound -2Tr(B A^-1 conj B)=    -18.56  Takagi product state=   -5.321  -||B||_HS^2/lmax(A)=  -3.363  diagonal product state= -1.609
+[0.1,1.0] K=  16  E0W=     3751.533  Z=     3767.253  Z-E0W=   15.720 <=    14892.0  E0W/(cK^2)=1.0446  | E0=  -15.720  lower bound -2Tr(B A^-1 conj B)=    -46.34  Takagi product state=  -11.616  -||B||_HS^2/lmax(A)=  -6.381  diagonal product state= -2.295
+[0.1,1.0] K=  32  E0W=    14714.388  Z=    14748.934  Z-E0W=   34.546 <=    49555.6  E0W/(cK^2)=1.0243  | E0=  -34.546  lower bound -2Tr(B A^-1 conj B)=   -106.34  Takagi product state=  -24.233  -||B||_HS^2/lmax(A)= -11.604  diagonal product state= -3.027
+[0.1,1.0] K=  64  E0W=    58202.422  Z=    58275.456  Z-E0W=   73.034 <=   165663.8  E0W/(cK^2)=1.0129  | E0=  -73.034  lower bound -2Tr(B A^-1 conj B)=   -230.66  Takagi product state=  -49.205  -||B||_HS^2/lmax(A)= -20.884  diagonal product state= -3.777
+[0.1,1.0] K= 128  E0W=   231383.443  Z=   231534.141  Z-E0W=  150.697 <=   555347.5  E0W/(cK^2)=1.0067  | E0= -150.697  lower bound -2Tr(B A^-1 conj B)=   -483.18  Takagi product state=  -98.566  -||B||_HS^2/lmax(A)= -37.932  diagonal product state= -4.533
+[0.1,1.0] K= 256  E0W=   922517.782  Z=   922824.302  Z-E0W=  306.520 <=  1864615.5  E0W/(cK^2)=1.0034  | E0= -306.520  lower bound -2Tr(B A^-1 conj B)=   -991.62  Takagi product state= -196.477  -||B||_HS^2/lmax(A)= -70.084  diagonal product state= -5.293
+[0.1,1.0] K= 512  E0W=  3683826.536  Z=  3684445.012  Z-E0W=  618.475 <=  6265970.2  E0W/(cK^2)=1.0017  | E0= -618.475  lower bound -2Tr(B A^-1 conj B)=  -2011.36  Takagi product state= -391.397  -||B||_HS^2/lmax(A)=-131.810  diagonal product state= -6.054
+[0.4,0.7] K=   8  E0W=      240.006  Z=      248.946  Z-E0W=    8.940 <=      630.5  E0W/(cK^2)=1.0999  | E0=   -8.940  lower bound -2Tr(B A^-1 conj B)=   -126.28  Takagi product state=   -4.604  -||B||_HS^2/lmax(A)=  -1.632  diagonal product state= -2.981
+[0.4,0.7] K=  16  E0W=      915.617  Z=      931.385  Z-E0W=   15.768 <=     2051.1  E0W/(cK^2)=1.0491  | E0=  -15.768  lower bound -2Tr(B A^-1 conj B)=   -486.38  Takagi product state=   -7.663  -||B||_HS^2/lmax(A)=  -2.418  diagonal product state= -3.265
+[0.4,0.7] K=  32  E0W=     3576.234  Z=     3605.085  Z-E0W=   28.851 <=     6786.7  E0W/(cK^2)=1.0244  | E0=  -28.851  lower bound -2Tr(B A^-1 conj B)=   -889.93  Takagi product state=  -14.092  -||B||_HS^2/lmax(A)=  -4.090  diagonal product state= -3.589
+[0.4,0.7] K=  64  E0W=    14133.326  Z=    14188.471  Z-E0W=   55.145 <=    22643.2  E0W/(cK^2)=1.0121  | E0=  -55.145  lower bound -2Tr(B A^-1 conj B)=  -1846.92  Takagi product state=  -26.960  -||B||_HS^2/lmax(A)=  -7.320  diagonal product state= -3.901
+[0.4,0.7] K= 128  E0W=    56194.603  Z=    56301.797  Z-E0W=  107.193 <=    75858.5  E0W/(cK^2)=1.0060  | E0= -107.193  lower bound -2Tr(B A^-1 conj B)=  -3690.04  Takagi product state=  -52.904  -||B||_HS^2/lmax(A)= -13.607  diagonal product state= -4.222
+[0.4,0.7] K= 256  E0W=   224105.668  Z=   224316.484  Z-E0W=  210.816 <=   254651.4  E0W/(cK^2)=1.0030  | E0= -210.816  lower bound -2Tr(B A^-1 conj B)=  -6986.90  Takagi product state= -104.897  -||B||_HS^2/lmax(A)= -25.860  diagonal product state= -4.540
+[0.4,0.7] K= 512  E0W=   895082.589  Z=   895500.286  Z-E0W=  417.697 <=   855698.8  E0W/(cK^2)=1.0015  | E0= -417.697  lower bound -2Tr(B A^-1 conj B)= -13191.91  Takagi product state= -209.001  -||B||_HS^2/lmax(A)= -49.891  diagonal product state= -4.861
+split at 0.4: K=  16  E0[eps,1]=  -15.720  E0[eps,c]+E0[c,1]=  -48.783  defect=  33.063  defect/K=2.066
+split at 0.4: K=  32  E0[eps,1]=  -34.546  E0[eps,c]+E0[c,1]= -100.508  defect=  65.962  defect/K=2.061
+split at 0.4: K=  64  E0[eps,1]=  -73.034  E0[eps,c]+E0[c,1]= -205.088  defect= 132.054  defect/K=2.063
+split at 0.4: K= 128  E0[eps,1]= -150.697  E0[eps,c]+E0[c,1]= -414.830  defect= 264.133  defect/K=2.064
+split at 0.4: K= 256  E0[eps,1]= -306.520  E0[eps,c]+E0[c,1]= -835.145  defect= 528.625  defect/K=2.065
+split at 0.7: K=  16  E0[eps,1]=  -15.720  E0[eps,c]+E0[c,1]=  -41.710  defect=  25.990  defect/K=1.624
+split at 0.7: K=  32  E0[eps,1]=  -34.546  E0[eps,c]+E0[c,1]=  -86.259  defect=  51.713  defect/K=1.616
+split at 0.7: K=  64  E0[eps,1]=  -73.034  E0[eps,c]+E0[c,1]= -176.536  defect= 103.502  defect/K=1.617
+split at 0.7: K= 128  E0[eps,1]= -150.697  E0[eps,c]+E0[c,1]= -358.234  defect= 207.536  defect/K=1.621
+split at 0.7: K= 256  E0[eps,1]= -306.520  E0[eps,c]+E0[c,1]= -722.138  defect= 415.618  defect/K=1.624

@@ -1,0 +1,43 @@
+(1) K=  16: c_h=0.20628  max |s_p sqrt(nm) B^h - c_h| over n,m>K/2 = 3.62e-01  ||B^h||_HS^2=8.38287  dyadic block (K/2,K]: 0.037588 = 2.010361 x c_h^2 (sum 1/n)^2  unpinned ||B^h_chi||_HS^2=3.346e+00
+(1) K=  64: c_h=0.20628  max |s_p sqrt(nm) B^h - c_h| over n,m>K/2 = 1.66e-02  ||B^h||_HS^2=10.53897  dyadic block (K/2,K]: 0.020036 = 1.002340 x c_h^2 (sum 1/n)^2  unpinned ||B^h_chi||_HS^2=3.366e+00
+(1) K= 256: c_h=0.20628  max |s_p sqrt(nm) B^h - c_h| over n,m>K/2 = 8.29e-06  ||B^h||_HS^2=12.85598  dyadic block (K/2,K]: 0.020329 = 1.000000 x c_h^2 (sum 1/n)^2  unpinned ||B^h_chi||_HS^2=3.366e+00
+PASS smoothed kernel: s_p sqrt(nm) B^h_nm -> c_h
+PASS smoothed kernel: every dyadic block carries ~c_h^2 ln^2 2 (not Hilbert-Schmidt)
+PASS unpinned smoothed kernel is Hilbert-Schmidt (converged)
+(2) lambda=0.1 K=   32: (eps^-d - eps)/(d+1)=2.4649  int exp(Z_K/s_p)=2.5304  Jensen lower bound from E0W=2.5128  sup_v|Z_K/s_p - c(v) lambda|=0.0375  endpoint exp(c(1) lambda)=4.0666
+(2) lambda=0.1 K=   64: (eps^-d - eps)/(d+1)=2.4649  int exp(Z_K/s_p)=2.5007  Jensen lower bound from E0W=2.4915  sup_v|Z_K/s_p - c(v) lambda|=0.0199  endpoint exp(c(1) lambda)=4.0666
+(2) lambda=0.1 K=  128: (eps^-d - eps)/(d+1)=2.4649  int exp(Z_K/s_p)=2.4838  Jensen lower bound from E0W=2.4791  sup_v|Z_K/s_p - c(v) lambda|=0.0104  endpoint exp(c(1) lambda)=4.0666
+(2) lambda=0.1 K=  256: (eps^-d - eps)/(d+1)=2.4649  int exp(Z_K/s_p)=2.4747  Jensen lower bound from E0W=nan  sup_v|Z_K/s_p - c(v) lambda|=0.0053  endpoint exp(c(1) lambda)=4.0666
+(2) lambda=0.1 K= 1024: (eps^-d - eps)/(d+1)=2.4649  int exp(Z_K/s_p)=2.4674  Jensen lower bound from E0W=nan  sup_v|Z_K/s_p - c(v) lambda|=0.0014  endpoint exp(c(1) lambda)=4.0666
+(2) lambda=0.5 K=   32: (eps^-d - eps)/(d+1)=274.8467  int exp(Z_K/s_p)=323.5872  Jensen lower bound from E0W=313.1147  sup_v|Z_K/s_p - c(v) lambda|=0.1876  endpoint exp(c(1) lambda)=1112.1777
+(2) lambda=0.5 K=   64: (eps^-d - eps)/(d+1)=274.8467  int exp(Z_K/s_p)=300.0124  Jensen lower bound from E0W=294.9718  sup_v|Z_K/s_p - c(v) lambda|=0.0996  endpoint exp(c(1) lambda)=1112.1777
+(2) lambda=0.5 K=  128: (eps^-d - eps)/(d+1)=274.8467  int exp(Z_K/s_p)=287.7352  Jensen lower bound from E0W=285.2917  sup_v|Z_K/s_p - c(v) lambda|=0.0518  endpoint exp(c(1) lambda)=1112.1777
+(2) lambda=0.5 K=  256: (eps^-d - eps)/(d+1)=274.8467  int exp(Z_K/s_p)=281.3969  Jensen lower bound from E0W=nan  sup_v|Z_K/s_p - c(v) lambda|=0.0265  endpoint exp(c(1) lambda)=1112.1777
+(2) lambda=0.5 K= 1024: (eps^-d - eps)/(d+1)=274.8467  int exp(Z_K/s_p)=276.5122  Jensen lower bound from E0W=nan  sup_v|Z_K/s_p - c(v) lambda|=0.0068  endpoint exp(c(1) lambda)=1112.1777
+(2) lambda=1.0 K=   32: (eps^-d - eps)/(d+1)=174404.7462  int exp(Z_K/s_p)=246968.9925  Jensen lower bound from E0W=231677.6189  sup_v|Z_K/s_p - c(v) lambda|=0.3751  endpoint exp(c(1) lambda)=1236939.3217
+(2) lambda=1.0 K=   64: (eps^-d - eps)/(d+1)=174404.7462  int exp(Z_K/s_p)=209978.6401  Jensen lower bound from E0W=203218.1834  sup_v|Z_K/s_p - c(v) lambda|=0.1993  endpoint exp(c(1) lambda)=1236939.3217
+(2) lambda=1.0 K=  128: (eps^-d - eps)/(d+1)=174404.7462  int exp(Z_K/s_p)=192127.8918  Jensen lower bound from E0W=189026.0599  sup_v|Z_K/s_p - c(v) lambda|=0.1036  endpoint exp(c(1) lambda)=1236939.3217
+(2) lambda=1.0 K=  256: (eps^-d - eps)/(d+1)=174404.7462  int exp(Z_K/s_p)=183282.3608  Jensen lower bound from E0W=nan  sup_v|Z_K/s_p - c(v) lambda|=0.0530  endpoint exp(c(1) lambda)=1236939.3217
+(2) lambda=1.0 K= 1024: (eps^-d - eps)/(d+1)=174404.7462  int exp(Z_K/s_p)=176636.4541  Jensen lower bound from E0W=nan  sup_v|Z_K/s_p - c(v) lambda|=0.0136  endpoint exp(c(1) lambda)=1236939.3217
+PASS joint limit: closed form = quadrature
+PASS joint limit lambda=0.1: Z_K/s_p -> c(v) lambda uniformly
+PASS joint limit lambda=0.1: vacuum mean -> closed form; Jensen bound from E0W below it and converging
+PASS joint limit lambda=0.5: Z_K/s_p -> c(v) lambda uniformly
+PASS joint limit lambda=0.5: vacuum mean -> closed form; Jensen bound from E0W below it and converging
+PASS joint limit lambda=1.0: Z_K/s_p -> c(v) lambda uniformly
+PASS joint limit lambda=1.0: vacuum mean -> closed form; Jensen bound from E0W below it and converging
+(3) K=  16: -C1' K - C2'(1+ln K)=  -52182.3 <= -(2/c_A) sum|B|^2/m=  -153.07 <= -2Tr(BA^-1B*)=   -46.34 <= E0=  -15.720 <= -||B||^2/lmax=  -6.381
+(3) K=  64: -C1' K - C2'(1+ln K)=  -74189.0 <= -(2/c_A) sum|B|^2/m=  -839.84 <= -2Tr(BA^-1B*)=  -230.66 <= E0=  -73.034 <= -||B||^2/lmax= -20.884
+(3) K= 256: -C1' K - C2'(1+ln K)= -105875.6 <= -(2/c_A) sum|B|^2/m= -3768.55 <= -2Tr(BA^-1B*)=  -991.62 <= E0= -306.520 <= -||B||^2/lmax= -70.084
+(3) K= 512: -C1' K - C2'(1+ln K)= -132474.5 <= -(2/c_A) sum|B|^2/m= -7727.54 <= -2Tr(BA^-1B*)= -2011.36 <= E0= -618.475 <= -||B||^2/lmax=-131.810
+PASS two-sided bound ordering at every K
+PASS weighted sum is linear in K (ratio to K settles within 5% between K=256 and 512)
+(4a) K=512 [eps,1], 24K vs 48K nodes: E0W 3683826.536254 vs 3683826.536254;  E0 -618.475382 vs -618.475382;  max|dA|=4.7e-10  max|dB|=3.4e-10
+PASS quadrature: E0 at K=512 stable to 1e-6 relative under node doubling
+(4b) cap cost K=128 j=200, 24K vs 48K nodes: ||V||_HS^2 0.80782713 vs 0.80782713;  lowest frequency 16698.036124 vs 16698.036124
+PASS quadrature: ||V_j||_HS^2 at K=128, j=200 stable to 1e-6 relative
+(4c) counting fit K= 48 J=120: window [1000, 9265]  C_fit/C_analytic = 0.9791
+(4c) counting fit K= 64 J=140: window [1000, 11869]  C_fit/C_analytic = 0.9915
+(4c) counting fit K= 96 J=180: window [1000, 15092]  C_fit/C_analytic = 0.9895
+PASS counting constant: fit within 2.5% of the analytic constant for every cutoff pair
+all revision checks passed

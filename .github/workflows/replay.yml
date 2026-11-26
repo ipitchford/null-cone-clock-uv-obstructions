@@ -1,0 +1,45 @@
+# SPDX-License-Identifier: MIT
+name: Replay
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+  MPLBACKEND: Agg
+jobs:
+  replay:
+    name: Manifest; fast checks under python -O; JSON comparison; negative control
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Check MANIFEST.sha256
+        run: sha256sum -c MANIFEST.sha256
+      - name: Install pinned packages
+        run: python3 -m pip install -r requirements.txt
+      - name: test_all.py and check_revision.py under -O in a fresh copy; compare revision.json
+        run: |
+          D="$RUNNER_TEMP/pkg"; mkdir -p "$D"; cp *.py "$D/"; mkdir "$D/logs"; cd "$D"
+          python3 -c 'import sys, numpy, scipy, matplotlib; print(sys.version, numpy.__version__, scipy.__version__, matplotlib.__version__)'
+          set -e
+          python3 -B -O test_all.py | tee test_all.out
+          test "$(grep -c '^PASS' test_all.out)" = "$(grep -c '^PASS' "$GITHUB_WORKSPACE/logs/test_all.txt")"
+          python3 -B -O check_revision.py | tee check_revision.out
+          test "$(grep -c '^PASS' check_revision.out)" = "$(grep -c '^PASS' "$GITHUB_WORKSPACE/logs/check_revision.txt")"
+          ! grep -q '^FAIL' test_all.out check_revision.out
+          python3 -B -O "$GITHUB_WORKSPACE/tools/compare_json.py" "$GITHUB_WORKSPACE/logs/revision.json" logs/revision.json
+      - name: Negative control (Wick vacuum reading shifted by 1e-3 must fail under -O)
+        run: |
+          N="$RUNNER_TEMP/neg"; mkdir -p "$N"; cp *.py "$N/"; cd "$N"
+          sed -i 's/(1 - eps)) < 1e-10/(1 - eps) - 1e-3) < 1e-10/' test_all.py
+          grep -q '(1 - eps) - 1e-3) < 1e-10' test_all.py
+          if python3 -B -O test_all.py > out.txt 2>&1; then echo "shifted reading not detected"; exit 1; fi
+          grep "^FAIL 9" out.txt; echo "negative control detected"
+      - name: Working tree unchanged
+        run: test -z "$(git status --porcelain)"

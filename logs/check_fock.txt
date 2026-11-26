@@ -1,0 +1,14 @@
+(a) K=   64: s_p * cost = [ 35.29  75.74 116.11 156.4  196.65]
+(a) K=  256: s_p * cost = [ 35.22  75.59 115.87 156.08 196.23]
+(a) K= 1024: s_p * cost = [ 35.2   75.55 115.81 155.99 196.12]
+(b) s_p=200 K=2 nmax=10: <0|u|0> = 0.9000000000;  lowest levels [0.8922 0.9576 1.0316 1.1158]
+(b) s_p=200 K=3 nmax=8: <0|u|0> = 0.9000000000;  lowest levels [0.8869 0.9389 0.9978 1.0658]
+(b) s_p=200 K=4 nmax=6: <0|u|0> = 0.9000000000;  lowest levels [0.8815 0.927  0.9787 1.021 ]
+(b) s_p=800 K=2 nmax=10: <0|u|0> = 0.9000000000;  lowest levels [0.8979 0.9143 0.9313 0.9488]
+(b) s_p=800 K=3 nmax=8: <0|u|0> = 0.9000000000;  lowest levels [0.8963 0.9094 0.923  0.9373]
+(b) s_p=800 K=4 nmax=6: <0|u|0> = 0.9000000000;  lowest levels [0.8947 0.9062 0.9181 0.9301]
+(c) lowest  3 levels of each: largest cosine 0.990462; cosines equal to 1 within 1e-9: 0
+(c) lowest  6 levels of each: largest cosine 0.995426; cosines equal to 1 within 1e-9: 0
+(c) lowest 10 levels of each: largest cosine 0.998244; cosines equal to 1 within 1e-9: 0
+(c) lowest 15 levels of each: largest cosine 0.999265; cosines equal to 1 within 1e-9: 0
+(c) lowest 20 levels of each: largest cosine 0.999942; cosines equal to 1 within 1e-9: 0

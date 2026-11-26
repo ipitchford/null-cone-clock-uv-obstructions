@@ -1,0 +1,324 @@
+{
+ "schemaVersion": "1.0",
+ "provenance": "Compiled 26 November 2026 for 0.1.0-candidate from the dated searches and source retrieval of the internal AI-assisted review (26 November 2026), refs.bib, REVIEW_SUMMARY.md and the paper (Sections 1, 11 and 13). It records scrutiny performed, not historical priority.",
+ "contributionMap": [
+  {
+   "claim": "Gaussian roughness: every Gaussian measure obeying the uncertainty relation gives probability one to configurations with infinite focusing on every subinterval; regulator-free Weyl form infinite",
+   "unit": "statement",
+   "paperLocation": "Theorem A, Proposition 5.1",
+   "searches": [
+    {
+     "date": "2026-11-26",
+     "corpus": "arXiv (titles, abstracts, authors, listings since 25 November 2026) and Semantic Scholar; the Evidence Press corpus",
+     "query": "responses to arXiv:2611.34924; gravitational clock, null cone quantisation, dressing time, Raychaudhuri operator, Wick or normal ordered exponential, Bogoliubov implementability of quadratic Hamiltonians"
+    },
+    {
+     "date": "2026-11-26",
+     "corpus": "the source and load-bearing cited works, obtained (arXiv copies) and read: Chandrasekaran 2026; Helfer 1996 and 1999 (part II); Freidel-Kirklin 2026; Bak et al. 2024; Fewster-Hollands 2005; Nam-Napiorkowski-Solovej 2016; Torre-Varadarajan 1999; Lill 2025; Khavkine-Moretti 2015; the five classic sources supplied by the owner on re-freeze",
+     "query": "exact statements of the source used by the paper (its equations 4.7, 4.22-4.27, 5.2, D.40, D.46 and others); which phenomena are known for quadratic Hamiltonians of linear fields; what covariant normal ordering defines"
+    }
+   ],
+   "closestPriorWork": "Helfer 1996; general Gaussian-measure facts (Bogachev)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "application to the source clock is new; mechanism is canonical short-distance behaviour"
+  },
+  {
+   "claim": "Weyl-ordered ground value grows like K^2 with sharp constant",
+   "unit": "statement",
+   "paperLocation": "Theorem B",
+   "searches": [
+    {
+     "date": "2026-11-26",
+     "corpus": "arXiv (titles, abstracts, authors, listings since 25 November 2026) and Semantic Scholar; the Evidence Press corpus",
+     "query": "responses to arXiv:2611.34924; gravitational clock, null cone quantisation, dressing time, Raychaudhuri operator, Wick or normal ordered exponential, Bogoliubov implementability of quadratic Hamiltonians"
+    },
+    {
+     "date": "2026-11-26",
+     "corpus": "the source and load-bearing cited works, obtained (arXiv copies) and read: Chandrasekaran 2026; Helfer 1996 and 1999 (part II); Freidel-Kirklin 2026; Bak et al. 2024; Fewster-Hollands 2005; Nam-Napiorkowski-Solovej 2016; Torre-Varadarajan 1999; Lill 2025; Khavkine-Moretti 2015; the five classic sources supplied by the owner on re-freeze",
+     "query": "exact statements of the source used by the paper (its equations 4.7, 4.22-4.27, 5.2, D.40, D.46 and others); which phenomena are known for quadratic Hamiltonians of linear fields; what covariant normal ordering defines"
+    }
+   ],
+   "closestPriorWork": "none found for this clock",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "in the stated Fock realisation"
+  },
+  {
+   "claim": "Normal-ordered ground value Theta(-K); not an operator on finite-particle vectors; exponential domain obstruction",
+   "unit": "statement",
+   "paperLocation": "Theorem C, Propositions 6.1-6.2",
+   "searches": [
+    {
+     "date": "2026-11-26",
+     "corpus": "arXiv (titles, abstracts, authors, listings since 25 November 2026) and Semantic Scholar; the Evidence Press corpus",
+     "query": "responses to arXiv:2611.34924; gravitational clock, null cone quantisation, dressing time, Raychaudhuri operator, Wick or normal ordered exponential, Bogoliubov implementability of quadratic Hamiltonians"
+    },
+    {
+     "date": "2026-11-26",
+     "corpus": "the source and load-bearing cited works, obtained (arXiv copies) and read: Chandrasekaran 2026; Helfer 1996 and 1999 (part II); Freidel-Kirklin 2026; Bak et al. 2024; Fewster-Hollands 2005; Nam-Napiorkowski-Solovej 2016; Torre-Varadarajan 1999; Lill 2025; Khavkine-Moretti 2015; the five classic sources supplied by the owner on re-freeze",
+     "query": "exact statements of the source used by the paper (its equations 4.7, 4.22-4.27, 5.2, D.40, D.46 and others); which phenomena are known for quadratic Hamiltonians of linear fields; what covariant normal ordering defines"
+    }
+   ],
+   "closestPriorWork": "Helfer 1996, 1999 (normal-ordered Hamiltonians not operators, unbounded below, trace lower bounds)",
+   "verdict": "partially-known-cited",
+   "verdictNote": "instance of Helfer phenomena with explicit rates; credited"
+  },
+  {
+   "claim": "Pinned cap amplitude survives window smoothing",
+   "unit": "statement",
+   "paperLocation": "Proposition 6.5",
+   "searches": [
+    {
+     "date": "2026-11-26",
+     "corpus": "arXiv (titles, abstracts, authors, listings since 25 November 2026) and Semantic Scholar; the Evidence Press corpus",
+     "query": "responses to arXiv:2611.34924; gravitational clock, null cone quantisation, dressing time, Raychaudhuri operator, Wick or normal ordered exponential, Bogoliubov implementability of quadratic Hamiltonians"
+    },
+    {
+     "date": "2026-11-26",
+     "corpus": "the source and load-bearing cited works, obtained (arXiv copies) and read: Chandrasekaran 2026; Helfer 1996 and 1999 (part II); Freidel-Kirklin 2026; Bak et al. 2024; Fewster-Hollands 2005; Nam-Napiorkowski-Solovej 2016; Torre-Varadarajan 1999; Lill 2025; Khavkine-Moretti 2015; the five classic sources supplied by the owner on re-freeze",
+     "query": "exact statements of the source used by the paper (its equations 4.7, 4.22-4.27, 5.2, D.40, D.46 and others); which phenomena are known for quadratic Hamiltonians of linear fields; what covariant normal ordering defines"
+    }
+   ],
+   "closestPriorWork": "none found",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": ""
+  },
+  {
+   "claim": "Wick-ordered clock form is not closable; every closable form below it is zero",
+   "unit": "statement",
+   "paperLocation": "Theorem D",
+   "searches": [
+    {
+     "date": "2026-11-26",
+     "corpus": "arXiv (titles, abstracts, authors, listings since 25 November 2026) and Semantic Scholar; the Evidence Press corpus",
+     "query": "responses to arXiv:2611.34924; gravitational clock, null cone quantisation, dressing time, Raychaudhuri operator, Wick or normal ordered exponential, Bogoliubov implementability of quadratic Hamiltonians"
+    },
+    {
+     "date": "2026-11-26",
+     "corpus": "the source and load-bearing cited works, obtained (arXiv copies) and read: Chandrasekaran 2026; Helfer 1996 and 1999 (part II); Freidel-Kirklin 2026; Bak et al. 2024; Fewster-Hollands 2005; Nam-Napiorkowski-Solovej 2016; Torre-Varadarajan 1999; Lill 2025; Khavkine-Moretti 2015; the five classic sources supplied by the owner on re-freeze",
+     "query": "exact statements of the source used by the paper (its equations 4.7, 4.22-4.27, 5.2, D.40, D.46 and others); which phenomena are known for quadratic Hamiltonians of linear fields; what covariant normal ordering defines"
+    }
+   ],
+   "closestPriorWork": "Freidel-Kirklin 2026 (covariant normal ordering; relation only under an identification not shown); Simon 1978 (canonical decomposition of forms)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "central result"
+  },
+  {
+   "claim": "Cap-cost Weyl law and configuration count constants",
+   "unit": "statement",
+   "paperLocation": "Theorems E, F",
+   "searches": [
+    {
+     "date": "2026-11-26",
+     "corpus": "arXiv (titles, abstracts, authors, listings since 25 November 2026) and Semantic Scholar; the Evidence Press corpus",
+     "query": "responses to arXiv:2611.34924; gravitational clock, null cone quantisation, dressing time, Raychaudhuri operator, Wick or normal ordered exponential, Bogoliubov implementability of quadratic Hamiltonians"
+    },
+    {
+     "date": "2026-11-26",
+     "corpus": "the source and load-bearing cited works, obtained (arXiv copies) and read: Chandrasekaran 2026; Helfer 1996 and 1999 (part II); Freidel-Kirklin 2026; Bak et al. 2024; Fewster-Hollands 2005; Nam-Napiorkowski-Solovej 2016; Torre-Varadarajan 1999; Lill 2025; Khavkine-Moretti 2015; the five classic sources supplied by the owner on re-freeze",
+     "query": "exact statements of the source used by the paper (its equations 4.7, 4.22-4.27, 5.2, D.40, D.46 and others); which phenomena are known for quadratic Hamiltonians of linear fields; what covariant normal ordering defines"
+    }
+   ],
+   "closestPriorWork": "source equations D.40, D.46 (count stated without constants)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": ""
+  },
+  {
+   "claim": "Angular obstruction: cost unbounded below; non-implementable at large fixed radial cutoff",
+   "unit": "statement",
+   "paperLocation": "Theorem G",
+   "searches": [
+    {
+     "date": "2026-11-26",
+     "corpus": "arXiv (titles, abstracts, authors, listings since 25 November 2026) and Semantic Scholar; the Evidence Press corpus",
+     "query": "responses to arXiv:2611.34924; gravitational clock, null cone quantisation, dressing time, Raychaudhuri operator, Wick or normal ordered exponential, Bogoliubov implementability of quadratic Hamiltonians"
+    },
+    {
+     "date": "2026-11-26",
+     "corpus": "the source and load-bearing cited works, obtained (arXiv copies) and read: Chandrasekaran 2026; Helfer 1996 and 1999 (part II); Freidel-Kirklin 2026; Bak et al. 2024; Fewster-Hollands 2005; Nam-Napiorkowski-Solovej 2016; Torre-Varadarajan 1999; Lill 2025; Khavkine-Moretti 2015; the five classic sources supplied by the owner on re-freeze",
+     "query": "exact statements of the source used by the paper (its equations 4.7, 4.22-4.27, 5.2, D.40, D.46 and others); which phenomena are known for quadratic Hamiltonians of linear fields; what covariant normal ordering defines"
+    }
+   ],
+   "closestPriorWork": "Helfer 1999; Torre-Varadarajan 1999; Shale 1962 (via Nam-Napiorkowski-Solovej eq. 14)",
+   "verdict": "partially-known-cited",
+   "verdictNote": "continuum case open; credited"
+  },
+  {
+   "claim": "Joint limit of the classical clock reading",
+   "unit": "statement",
+   "paperLocation": "Proposition 10.1",
+   "searches": [
+    {
+     "date": "2026-11-26",
+     "corpus": "arXiv (titles, abstracts, authors, listings since 25 November 2026) and Semantic Scholar; the Evidence Press corpus",
+     "query": "responses to arXiv:2611.34924; gravitational clock, null cone quantisation, dressing time, Raychaudhuri operator, Wick or normal ordered exponential, Bogoliubov implementability of quadratic Hamiltonians"
+    },
+    {
+     "date": "2026-11-26",
+     "corpus": "the source and load-bearing cited works, obtained (arXiv copies) and read: Chandrasekaran 2026; Helfer 1996 and 1999 (part II); Freidel-Kirklin 2026; Bak et al. 2024; Fewster-Hollands 2005; Nam-Napiorkowski-Solovej 2016; Torre-Varadarajan 1999; Lill 2025; Khavkine-Moretti 2015; the five classic sources supplied by the owner on re-freeze",
+     "query": "exact statements of the source used by the paper (its equations 4.7, 4.22-4.27, 5.2, D.40, D.46 and others); which phenomena are known for quadratic Hamiltonians of linear fields; what covariant normal ordering defines"
+    }
+   ],
+   "closestPriorWork": "none found",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": ""
+  },
+  {
+   "claim": "Method: separation of four ultraviolet mechanisms with explicit quadratic-form kernels",
+   "unit": "method",
+   "paperLocation": "Sections 3-10",
+   "searches": [
+    {
+     "date": "2026-11-26",
+     "corpus": "arXiv (titles, abstracts, authors, listings since 25 November 2026) and Semantic Scholar; the Evidence Press corpus",
+     "query": "responses to arXiv:2611.34924; gravitational clock, null cone quantisation, dressing time, Raychaudhuri operator, Wick or normal ordered exponential, Bogoliubov implementability of quadratic Hamiltonians"
+    },
+    {
+     "date": "2026-11-26",
+     "corpus": "the source and load-bearing cited works, obtained (arXiv copies) and read: Chandrasekaran 2026; Helfer 1996 and 1999 (part II); Freidel-Kirklin 2026; Bak et al. 2024; Fewster-Hollands 2005; Nam-Napiorkowski-Solovej 2016; Torre-Varadarajan 1999; Lill 2025; Khavkine-Moretti 2015; the five classic sources supplied by the owner on re-freeze",
+     "query": "exact statements of the source used by the paper (its equations 4.7, 4.22-4.27, 5.2, D.40, D.46 and others); which phenomena are known for quadratic Hamiltonians of linear fields; what covariant normal ordering defines"
+    }
+   ],
+   "closestPriorWork": "Helfer; Nam-Napiorkowski-Solovej; Bruneau-Derezinski; Derezinski",
+   "verdict": "partially-known-cited",
+   "verdictNote": "tools credited"
+  }
+ ],
+ "sourcesReadInFull": [
+  {
+   "citation": "Chandrasekaran, V. (2026), An algebraic quantization of gravity from the null cone, arXiv:2611.34924v1",
+   "usedFor": "the construction under study; every source equation cited",
+   "readWhat": "whole paper",
+   "date": "2026-11-26",
+   "evidenceLocator": "https://arxiv.org/abs/2611.34924v1"
+  },
+  {
+   "citation": "Helfer, A. D. (1996), The stress-energy operator, Class. Quantum Grav. 13, L129",
+   "usedFor": "mechanism behind Theorem C",
+   "readWhat": "whole paper (arXiv gr-qc/9602060v2)",
+   "date": "2026-11-26",
+   "evidenceLocator": "https://doi.org/10.1088/0264-9381/13/11/002"
+  },
+  {
+   "citation": "Helfer, A. D. (1999), The Hamiltonians of linear quantum fields II, arXiv:hep-th/9908012v3",
+   "usedFor": "Theorems 2-5 used for C and G",
+   "readWhat": "Theorems 2-5, Corollary 2",
+   "date": "2026-11-26",
+   "evidenceLocator": "https://arxiv.org/abs/hep-th/9908012v3"
+  },
+  {
+   "citation": "Freidel, L. and Kirklin, J. (2026), Gravitational null rays, JHEP 08 (2026) 130",
+   "usedFor": "covariant normal ordering; relation to Theorem D",
+   "readWhat": "abstract, Sections 3-4, Appendix C",
+   "date": "2026-11-26",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP08(2026)130"
+  },
+  {
+   "citation": "Nam, P. T., Napiorkowski, M. and Solovej, J. P. (2016), JFA 270, 4340",
+   "usedFor": "Shale condition (eq. 14), Theorem 1 bounds",
+   "readWhat": "Theorems 1-2",
+   "date": "2026-11-26",
+   "evidenceLocator": "https://doi.org/10.1016/j.jfa.2015.12.007"
+  },
+  {
+   "citation": "Khavkine, I. and Moretti, V. (2015), Algebraic QFT in curved spacetime and quasifree Hadamard states",
+   "usedFor": "existence of the Q-vacuum (Proposition 9.5)",
+   "readWhat": "Proposition 11, Theorem 2",
+   "date": "2026-11-26",
+   "evidenceLocator": "https://doi.org/10.1007/978-3-319-21353-8_5"
+  },
+  {
+   "citation": "Fewster, C. J. and Hollands, S. (2005), Rev. Math. Phys. 17, 577",
+   "usedFor": "quantum energy inequalities (Section 6)",
+   "readWhat": "Theorem 4.1",
+   "date": "2026-11-26",
+   "evidenceLocator": "https://doi.org/10.1142/S0129055X05002406"
+  },
+  {
+   "citation": "Torre, C. G. and Varadarajan, M. (1999), Class. Quantum Grav. 16, 2651",
+   "usedFor": "non-implementable evolution (credit)",
+   "readWhat": "abstract and main theorem",
+   "date": "2026-11-26",
+   "evidenceLocator": "https://doi.org/10.1088/0264-9381/16/8/306"
+  }
+ ],
+ "limitationTriage": [
+  {
+   "limitation": "Linearised sector only",
+   "closingQuestion": "Does any obstruction persist in the non-linear construction?",
+   "triedOrSearched": "conditional extension under (H), Proposition 8.1",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "stated in abstract and Section 11",
+   "whyNotClosedNow": "stated in abstract and Section 11"
+  },
+  {
+   "limitation": "One natural Fock realisation; the source does not force it",
+   "closingQuestion": "Which representation does the source use?",
+   "triedOrSearched": "dependence stated per theorem; A, B0, E, F are realisation-independent",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "stated in Section 2.5",
+   "whyNotClosedNow": "stated in Section 2.5"
+  },
+  {
+   "limitation": "Theorem G at fixed radial cutoff only",
+   "closingQuestion": "Is the diagonalising transformation non-implementable with all radial modes?",
+   "triedOrSearched": "attempted in the revision round; the pair block is not Hilbert-Schmidt so the inequality used degenerates",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "numerically supported; Section 13",
+   "whyNotClosedNow": "numerically supported; Section 13"
+  },
+  {
+   "limitation": "Not every self-adjoint realisation is excluded",
+   "closingQuestion": "Can another prescription give a clock?",
+   "triedOrSearched": "the three natural prescriptions examined",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "Section 6.8 table",
+   "whyNotClosedNow": "Section 6.8 table"
+  },
+  {
+   "limitation": "Scripts must fail under python -O",
+   "closingQuestion": "Do the checks survive optimisation?",
+   "triedOrSearched": "explicit check() with SystemExit; negative control exits 1 under -O",
+   "estimatedCost": "hours",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "Literature search of limited scope; source posted the day before",
+   "closingQuestion": "Would a wider search change attribution?",
+   "triedOrSearched": "arXiv and Semantic Scholar searches on 26 November 2026; load-bearing sources read",
+   "estimatedCost": "library time",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "priority claimed only within the searches",
+   "whyNotClosedNow": "priority claimed only within the searches"
+  }
+ ],
+ "extensionScout": {
+  "by": "the internal review, the cross-model review and the lead",
+  "date": "2026-11-26",
+  "proposals": [
+   "lower bound in Theorem C",
+   "smooth windows",
+   "existence of the Q-vacuum",
+   "joint scaling limit",
+   "continuum non-implementability in Theorem G"
+  ],
+  "actions": [
+   "done: Theorem C(iii)",
+   "done: Proposition 6.5",
+   "done: Proposition 9.5",
+   "done: Proposition 10.1",
+   "attempted, not landed: open problem"
+  ]
+ }
+}

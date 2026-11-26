@@ -1,0 +1,4 @@
+eps=0.05: Weyl coefficient   16.380, ratio at K=256 1.0029;  normal-ordered slope    -2.873;  Im Bbar_KK  -15.7059 (limit  -15.7080);  angular e_j/t_j^2 ->  -1.5454;  K0(s_p=100) = 4;  C fit/analytic = 0.9733
+eps=0.10: Weyl coefficient   14.028, ratio at K=256 1.0034;  normal-ordered slope    -1.219;  Im Bbar_KK   -7.8537 (limit   -7.8540);  angular e_j/t_j^2 ->  -1.1585;  K0(s_p=100) = 5
+eps=0.20: Weyl coefficient   12.410, ratio at K=256 1.0037;  normal-ordered slope    -0.462;  Im Bbar_KK   -3.9270 (limit   -3.9270);  angular e_j/t_j^2 ->  -0.6693;  K0(s_p=100) = 6;  C fit/analytic = 0.9948
+eps=0.40: Weyl coefficient   12.560, ratio at K=256 1.0039;  normal-ordered slope    -0.139;  Im Bbar_KK   -1.9635 (limit   -1.9635);  angular e_j/t_j^2 ->  -0.3036;  K0(s_p=100) = 8

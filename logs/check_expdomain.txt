@@ -1,0 +1,13 @@
+(a,b) K=   8: min A/D =  25.376 >= c_A = 21.932;  1-||G|| = 0.6062 >= 0.1;  omega_min = 35.886 >= 21.932;  ||V||_HS^2 = 0.0322 <= (2||G||_HS/(1-||G||))^2 = 1.71
+(a,b) K=  32: min A/D =  22.908 >= c_A = 21.932;  1-||G|| = 0.4852 >= 0.1;  omega_min = 35.376 >= 21.932;  ||V||_HS^2 = 0.0561 <= (2||G||_HS/(1-||G||))^2 = 4.78
+(a,b) K= 128: min A/D =  22.206 >= c_A = 21.932;  1-||G|| = 0.4004 >= 0.1;  omega_min = 35.243 >= 21.932;  ||V||_HS^2 = 0.0830 <= (2||G||_HS/(1-||G||))^2 = 10.27
+(a,b) K= 512: min A/D =  22.008 >= c_A = 21.932;  1-||G|| = 0.3434 >= 0.1;  omega_min = 35.209 >= 21.932;  ||V||_HS^2 = 0.1111 <= (2||G||_HS/(1-||G||))^2 = 18.42
+(c) s_p=  10.0: criterion first met at K0 = 1  (norm 6.7 at K=1; one below: nan)
+(c) s_p=  20.0: criterion first met at K0 = 2  (norm 11.9 at K=2; one below: 0.749)
+(c) s_p=  50.0: criterion first met at K0 = 3  (norm 2.05 at K=3; one below: 0.602)
+(c) s_p= 100.0: criterion first met at K0 = 5  (norm 1.66 at K=5; one below: 0.814)
+(c) s_p= 200.0: criterion first met at K0 = 8  (norm 1.15 at K=8; one below: 0.785)
+(d,e) K=   16: Z =       3767.3  Var =    1.586e+06  4Var/Z^2 = 0.44712  (x K = 7.154);   ||:Xi_K: Omega|| =     145.70  (/K = 9.106)
+(d,e) K=   64: Z =      58275.5  Var =    1.033e+08  4Var/Z^2 = 0.12168  (x K = 7.788);   ||:Xi_K: Omega|| =     618.87  (/K = 9.670)
+(d,e) K=  256: Z =     922824.3  Var =    6.677e+09  4Var/Z^2 = 0.03136  (x K = 8.029);   ||:Xi_K: Omega|| =    2498.41  (/K = 9.759)
+(d,e) K= 1024: Z =   14723796.8  Var =    4.293e+11  4Var/Z^2 = 0.00792  (x K = 8.111);   ||:Xi_K: Omega|| =    9999.53  (/K = 9.765)

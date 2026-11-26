@@ -1,0 +1,14 @@
+s_p=1.0: beta0 = 0.0000-17.4533j;  lim q[Psi_K] = pi^2/(2 s_p^2 eps^2 (1-eps)) = 548.311;  C = 1 + C_A = 5200.5
+  K=    8  c_K=0.6688  ||Psi||=0.4786  ||beta_K-beta0||/||beta0||=0.6040  vacuum part=  252.42  two-particle= 1758.89  q= 2011.31  sup(1+A)/D= 115.51  | min clock on Omega+t Psi = 0.7897 (admixture norm 0.00354)
+  K=   32  c_K=0.3635  ||Psi||=0.2666  ||beta_K-beta0||/||beta0||=0.4350  vacuum part=  325.12  two-particle= 1459.62  q= 1784.74  sup(1+A)/D= 171.87  | min clock on Omega+t Psi = 0.7376 (admixture norm 0.00254)
+  K=  128  c_K=0.2437  ||Psi||=0.1793  ||beta_K-beta0||/||beta0||=0.3199  vacuum part=  373.90  two-particle= 1188.00  q= 1561.90  sup(1+A)/D= 202.69  | min clock on Omega+t Psi = 0.6855 (admixture norm 0.00210)
+  K=  512  c_K=0.1825  ||Psi||=0.1342  ||beta_K-beta0||/||beta0||=0.2465  vacuum part=  406.83  two-particle=  985.18  q= 1392.01  sup(1+A)/D= 214.22  | min clock on Omega+t Psi = 0.6375 (admixture norm 0.00184)
+  K= 2048  c_K=0.1457  ||Psi||=0.1072  ||beta_K-beta0||/||beta0||=0.1986  vacuum part=  429.88  two-particle=  836.84  q= 1266.72  sup(1+A)/D= 217.84  | min clock on Omega+t Psi = 0.5950 (admixture norm 0.00166)
+s_p=4.0: beta0 = 0.0000-4.3633j;  lim q[Psi_K] = pi^2/(2 s_p^2 eps^2 (1-eps)) = 34.269;  C = 1 + C_A = 1300.9
+  K=    8  c_K=0.6688  ||Psi||=0.4786  ||beta_K-beta0||/||beta0||=0.6040  vacuum part=   15.78  two-particle=  116.70  q=  132.48  sup(1+A)/D=  29.07  | min clock on Omega+t Psi = 0.7953 (admixture norm 0.01345)
+  K=  128  c_K=0.2437  ||Psi||=0.1793  ||beta_K-beta0||/||beta0||=0.3199  vacuum part=   23.37  two-particle=   75.77  q=   99.13  sup(1+A)/D=  50.69  | min clock on Omega+t Psi = 0.6887 (admixture norm 0.00827)
+  K= 2048  c_K=0.1457  ||Psi||=0.1072  ||beta_K-beta0||/||beta0||=0.1986  vacuum part=   26.87  two-particle=   52.87  q=   79.74  sup(1+A)/D=  54.46  | min clock on Omega+t Psi = 0.5971 (admixture norm 0.00660)
+s_p=100.0: beta0 = 0.0000-0.1745j;  lim q[Psi_K] = pi^2/(2 s_p^2 eps^2 (1-eps)) = 0.055;  C = 1 + C_A = 53.0
+  K=    8  c_K=0.6688  ||Psi||=0.4786  ||beta_K-beta0||/||beta0||=0.6040  vacuum part=    0.03  two-particle=    0.73  q=    0.75  sup(1+A)/D=   1.57  | min clock on Omega+t Psi = 0.8706 (admixture norm 0.09447)
+  K=  128  c_K=0.2437  ||Psi||=0.1793  ||beta_K-beta0||/||beta0||=0.3199  vacuum part=    0.04  two-particle=    0.23  q=    0.26  sup(1+A)/D=   2.05  | min clock on Omega+t Psi = 0.7729 (admixture norm 0.12443)
+  K= 2048  c_K=0.1457  ||Psi||=0.1072  ||beta_K-beta0||/||beta0||=0.1986  vacuum part=    0.04  two-particle=    0.12  q=    0.17  sup(1+A)/D=   2.18  | min clock on Omega+t Psi = 0.6681 (admixture norm 0.12643)

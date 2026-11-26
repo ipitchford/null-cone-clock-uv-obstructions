@@ -1,0 +1,19 @@
+PASS 1  commutator [x,x'] = i pi sgn / s_p 3.14159
+PASS 2  kernel remainder <= 17/(8 a^2) 5.353 <= 13.281
+PASS 3  Weyl constant 922824.3
+PASS 4  trace-norm bound and ratio Z-E0W=306.52, ratio=1.0034
+PASS 5  -2Tr(B A^-1 B*) <= E0 <= -||B||^2/lmax(A) -991.6 <= -306.5 <= -70.1
+PASS 5b c_A D <= A <= C_A D and 1 - ||G|| >= eps [22.08, 210.1], 1-||G||=0.369
+PASS 5c E0 = -sum omega ||v||^2, omega_min bound, NNS bound ||V||_HS^2=0.0970
+PASS 6  admissible pair: formula = mode sum >= lower bound 322.57 >= 89.36
+PASS 7  Theorem D(i): norm, vacuum-component distance, two-particle part decrease dist 0.513->0.371
+PASS 8  Bbar_nn -> -i pi/(4 eps) -7.85374
+PASS 9  Wick vacuum reading 0.900000000000
+PASS 10 cost spectrum j=2 and solver diagnostics 348.521
+PASS 11 fitted counting constant vs (1-eps^3)/(1152 pi^7) 2.8468e-07 vs 2.8712e-07
+PASS 12 combined coefficients 0.0541, 0.0970
+PASS 13 Theorem G: pair coefficient -> G0; E0_j <= e_j < 0; ||V|| bound e_j/t_j^2=-1.158, ||V_j||_HS^2=0.217
+PASS 14 exponential-domain criterion first met at K = 5 for s_p = 100 0.814, 1.662
+PASS 15 Theorem D(ii): q[e_1 + t Y e_1] decreases in proportion to c q/c = 328, 377
+PASS 16 clock-excess cost decreases with K; Chebyshev ratio 4Var/Z^2 < 10/K 3.832 -> 2.952; 0.0314
+all tests passed

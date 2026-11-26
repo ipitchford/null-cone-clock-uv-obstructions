@@ -1,0 +1,13 @@
+clock-only one-particle costs per harmonic (units 1/s), K=   32: [ 4.502 10.722 17.791 25.791]   ln(K)/(2 pi^2) = 0.1756   1/cost_1 = 0.2221
+clock-only one-particle costs per harmonic (units 1/s), K=   64: [ 3.832  8.935 14.492 20.529]   ln(K)/(2 pi^2) = 0.2107   1/cost_1 = 0.2610
+clock-only one-particle costs per harmonic (units 1/s), K=  128: [ 3.334  7.67  12.274 17.155]   ln(K)/(2 pi^2) = 0.2458   1/cost_1 = 0.2999
+clock-only one-particle costs per harmonic (units 1/s), K=  256: [ 2.952  6.724 10.671 14.789]   ln(K)/(2 pi^2) = 0.2809   1/cost_1 = 0.3387
+clock-only one-particle costs per harmonic (units 1/s), K=  512: [ 2.65   5.987  9.452 13.026]   ln(K)/(2 pi^2) = 0.3160   1/cost_1 = 0.3773
+clock-only one-particle costs per harmonic (units 1/s), K= 1024: [ 2.406  5.398  8.49  11.656]   ln(K)/(2 pi^2) = 0.3512   1/cost_1 = 0.4156
+slope of 1/(s nu_1) against ln K: 0.0559   (1/(2 pi^2) = 0.0507)
+delta=0.05 Q*=0.5: coefficient of s^(3/4): fitted 0.0340, analytic 0.0343;  cap only 0.0386;  nu_i(H) >= nu_i(Q/Q*) for all i: True;  relative difference -1.0%
+delta=0.05 Q*=1.0: coefficient of s^(3/4): fitted 0.0533, analytic 0.0541;  cap only 0.0648;  nu_i(H) >= nu_i(Q/Q*) for all i: True;  relative difference -1.5%
+delta=0.05 Q*=2.0: coefficient of s^(3/4): fitted 0.0820, analytic 0.0836;  cap only 0.1091;  nu_i(H) >= nu_i(Q/Q*) for all i: True;  relative difference -1.9%
+delta=0.2 Q*=0.5: coefficient of s^(3/4): fitted 0.0367, analytic 0.0370;  cap only 0.0386;  nu_i(H) >= nu_i(Q/Q*) for all i: True;  relative difference -0.8%
+delta=0.2 Q*=1.0: coefficient of s^(3/4): fitted 0.0599, analytic 0.0603;  cap only 0.0648;  nu_i(H) >= nu_i(Q/Q*) for all i: True;  relative difference -0.7%
+delta=0.2 Q*=2.0: coefficient of s^(3/4): fitted 0.0960, analytic 0.0970;  cap only 0.1091;  nu_i(H) >= nu_i(Q/Q*) for all i: True;  relative difference -1.0%

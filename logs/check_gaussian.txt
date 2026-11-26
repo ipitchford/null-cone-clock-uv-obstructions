@@ -1,0 +1,5 @@
+r=0.400  |gamma_hat|: formula   78.473, mode sum   78.473, lower bound   16.361;   mu(Xi_I <= 1) <= 0.0127;   |int e w^-3/2| = 2.4e-10
+r=0.200  |gamma_hat|: formula  160.408, mode sum  160.408, lower bound   40.440;   mu(Xi_I <= 1) <= 0.0062;   |int e w^-3/2| = 1.5e-11
+r=0.100  |gamma_hat|: formula  322.566, mode sum  322.566, lower bound   89.358;   mu(Xi_I <= 1) <= 0.0031;   |int e w^-3/2| = 1.2e-12
+r=0.050  |gamma_hat|: formula  646.010, mode sum  646.010, lower bound  187.802;   mu(Xi_I <= 1) <= 0.0015;   |int e w^-3/2| = 1.0e-13
+r=0.025  |gamma_hat|: formula 1292.460, mode sum 1292.460, lower bound  385.058;   mu(Xi_I <= 1) <= 0.0008;   |int e w^-3/2| = 9.4e-15
